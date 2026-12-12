@@ -10,13 +10,13 @@ const Projects: NextPage = () => {
 			<Card
 				colorCode='4'
 				title='Grab — GrabInsure'
-				stack='TypeScript, React, Node.js, AWS, OpenTelemetry, Pyroscope'
-				body='Full-stack, platform infrastructure, observability, security, and AI-workflow engineering across Grab’s regional insurance platform.'
+				stack='Agentic Engineering, TypeScript, React, Node.js, AWS, OpenTelemetry'
+				body='Agentic development, full-stack platform infrastructure, observability, security hardening, and regional product launches across Grab’s insurance platform.'
 				highlights={[
-					'Platform & Frontend Infrastructure: Migrated consumer and partner webviews to S3 + CloudFront, cutting frontend services by 67% with zero downtime; co-led platform consolidation and built self-serve product configuration UIs; upgraded all 7 frontend services to Node 24 LTS.',
-					'Observability & Security Hardening: Rolled out OpenTelemetry tracing across 31 backend services (100%), PII-safe structured logging, and Pyroscope profiling; audited ~200 public endpoints, replaced catch-all routing with explicit allowlists and rate limits, and eliminated PII/token leaks.',
-					'AI Workflows & CI Performance: Built an autonomous CI test optimization loop (35+ MRs merged, router suites down 91%, suite runs down 42–62%, runner-minutes down ~75%) and live-service verification skills, shipping high-volume AI-assisted delivery with 0 production bugs.',
-					'Regional Product Launches & Guest Checkout: Built guest purchase and account-linking backend (decoupled login, reusable Email/WhatsApp OTP) and shipped full-stack launches across Singapore, Indonesia, and Thailand (EV/Hybrid motor, scam protection, and income protection).',
+					'Autonomous Agentic Engineering & CI Performance: Built scheduled autonomous coding-agent loops that detect slow CI suites, apply fixes, run strict before/after benchmarks, auto-discard weak batches, and open MRs (35+ MRs merged, router suites down 91%, suite runs down 42–62%, runner-minutes down ~75%).',
+					'Verification-First Guardrails & Team Enablement: Built live-service verification skills that validate changes against real running services before merge—keeping high-volume agentic delivery at 0 production bugs—and led AI tech talks, hands-on workshops (model selection, guardrails, git worktrees), and peer mentoring.',
+					'Observability & AI-Assisted Security Hardening: Automated large parts of a ~200-endpoint security audit, remediation, and verification workflow with AI (explicit allowlists, rate limits, zero PII/token leaks), and rolled out OpenTelemetry tracing across 31 backend services (100%), PII-safe structured logging, and Pyroscope profiling.',
+					'Platform Infrastructure & Regional Launches: Migrated consumer and partner webviews to S3 + CloudFront (-67% frontend services, zero downtime), co-led platform consolidation with self-serve product configuration UIs, upgraded all 7 frontend services to Node 24 LTS, and shipped guest checkout (decoupled login, reusable Email/WhatsApp OTP) plus regional launches across SG, ID, and TH.',
 				]}
 			/>
 			<Card
