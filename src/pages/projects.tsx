@@ -10,13 +10,13 @@ const Projects: NextPage = () => {
 			<Card
 				colorCode='4'
 				title='Grab — GrabInsure'
-				stack='TypeScript, React, Node.js, AWS, OpenTelemetry, Pyroscope'
-				body='Full-stack, platform infrastructure, observability, security, and AI-workflow engineering across Grab’s regional insurance platform.'
+				stack='Agentic Engineering, TypeScript, React, Node.js, AWS, OpenTelemetry'
+				body='Agentic development, platform infrastructure, observability, security hardening, and regional product launches for Grab’s insurance platform.'
 				highlights={[
-					'Platform & Frontend Infrastructure: Migrated consumer and partner webviews to S3 + CloudFront, cutting frontend services by 67% with zero downtime; co-led platform consolidation and built self-serve product configuration UIs; upgraded all 7 frontend services to Node 24 LTS.',
-					'Observability & Security Hardening: Rolled out OpenTelemetry tracing across 31 backend services (100%), PII-safe structured logging, and Pyroscope profiling; audited ~200 public endpoints, replaced catch-all routing with explicit allowlists and rate limits, and eliminated PII/token leaks.',
-					'AI Workflows & CI Performance: Built an autonomous CI test optimization loop (35+ MRs merged, router suites down 91%, suite runs down 42–62%, runner-minutes down ~75%) and live-service verification skills, shipping high-volume AI-assisted delivery with 0 production bugs.',
-					'Regional Product Launches & Guest Checkout: Built guest purchase and account-linking backend (decoupled login, reusable Email/WhatsApp OTP) and shipped full-stack launches across Singapore, Indonesia, and Thailand (EV/Hybrid motor, scam protection, and income protection).',
+					'AI & Agentic Workflows: Built autonomous CI optimization loops (35+ MRs, suites up to 91% faster, ~75% lower runner-minutes) and live-service verification guardrails, keeping high-volume delivery at 0 production bugs.',
+					'Team Enablement: Led internal AI talks, hands-on workshops (model choice, guardrails, git worktrees), and peer mentoring.',
+					'Observability & Security: Automated security audits across ~200 public endpoints (zero PII/token leaks) and rolled out 100% OpenTelemetry tracing across 31 services plus Pyroscope profiling.',
+					'Platform & Product Delivery: Migrated webviews to S3 + CloudFront (-67% services, zero downtime), built self-serve product configuration UIs, and shipped guest checkout & regional launches across SG, ID, and TH.',
 				]}
 			/>
 			<Card

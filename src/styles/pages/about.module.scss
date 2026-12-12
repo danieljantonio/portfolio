@@ -45,6 +45,16 @@
 			padding-right: 1rem;
 		}
 	}
+	.skill-group {
+		margin-bottom: 1.5rem;
+		.skill-title {
+			color: $text-light;
+			margin-bottom: 0.25rem;
+		}
+		.skill-items {
+			font-weight: normal;
+		}
+	}
 }
 
 @media (max-width: 890px) {

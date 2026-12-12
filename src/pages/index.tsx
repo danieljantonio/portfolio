@@ -22,7 +22,8 @@ const Home: NextPage = () => {
 					<a href='https://www.grab.com' target='_blank' className='highlight' rel='noreferrer'>
 						Grab
 					</a>
-					&apos;s insurance platform (GrabInsure), focusing on frontend &amp; platform infrastructure, observability, security hardening, and AI-assisted developer workflows. Previously, I built enterprise banking systems at Accenture in Kuala Lumpur, worked at{' '}
+					&apos;s insurance platform (GrabInsure), specializing in{' '}
+					<span className='highlight'>AI &amp; agentic development</span>, frontend &amp; platform infrastructure, observability, and security hardening—building autonomous coding-agent loops, live-service verification guardrails, and mentoring teams on practical, cost-effective AI workflows. Previously, I built enterprise banking systems at Accenture in Kuala Lumpur, worked at{' '}
 					<a href='https://pixlr.com' target='_blank' className='highlight' rel='noreferrer'>
 						Pixlr
 					</a>
@@ -41,13 +42,13 @@ const Home: NextPage = () => {
 				<Card
 					colorCode='4'
 					title='Grab — GrabInsure'
-					stack='TypeScript, React, Node.js, AWS, OpenTelemetry, CI/CD'
-					body='Leading cross-team platform infrastructure, observability, security hardening, AI-assisted CI/verification workflows, and regional insurance product launches across Southeast Asia.'
+					stack='Agentic Engineering, TypeScript, React, Node.js, AWS, OpenTelemetry'
+					body='Senior engineer on Grab’s regional insurance platform—leading AI & agentic workflows, platform infrastructure, observability, security, and product launches.'
 					highlights={[
-						'Migrated consumer and partner webviews to S3 + CloudFront, cutting frontend services by 67% with zero downtime, and co-led platform consolidation with self-serve product configuration UIs.',
-						'Rolled out OpenTelemetry tracing (100% across 31 services), structured PII-safe logging, Pyroscope profiling, and security hardening across ~200 public endpoints.',
-						'Built autonomous CI test optimization loops (suites up to 91% faster, ~75% lower runner-minutes) and live-service verification tooling to ship high-volume AI-assisted delivery with 0 production bugs.',
-						'Built guest checkout & account-linking backend and shipped regional insurance launches across Singapore, Indonesia, and Thailand.',
+						'Built autonomous coding-agent CI loops (tests up to 91% faster, ~75% lower runner-minutes) and live-service verification guardrails, shipping AI-accelerated work with 0 production bugs.',
+						'Drove team AI adoption through talks, hands-on workshops, and peer mentoring on practical agentic workflows.',
+						'Hardened ~200 public endpoints with AI-assisted audits and rolled out 100% OpenTelemetry tracing across 31 backend services.',
+						'Cut frontend services by 67% with a zero-downtime S3/CloudFront migration and shipped guest checkout & regional launches across SG, ID, and TH.',
 					]}
 				/>
 				<Card
