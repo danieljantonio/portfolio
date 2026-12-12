@@ -1,23 +1,23 @@
 // @ts-check
+import { z } from "zod";
 import { clientEnv, clientSchema } from "./schema.mjs";
 
 const _clientEnv = clientSchema.safeParse(clientEnv);
 
 export const formatErrors = (
-  /** @type {import('zod').ZodFormattedError<Map<string,string>,string>} */
+  /** @type {Record<string, string[] | undefined>} */
   errors,
 ) =>
   Object.entries(errors)
     .map(([name, value]) => {
-      if (value && "_errors" in value)
-        return `${name}: ${value._errors.join(", ")}\n`;
+      if (value && value.length > 0) return `${name}: ${value.join(", ")}\n`;
     })
     .filter(Boolean);
 
 if (_clientEnv.success === false) {
   console.error(
     "❌ Invalid environment variables:\n",
-    ...formatErrors(_clientEnv.error.format()),
+    ...formatErrors(z.flattenError(_clientEnv.error).fieldErrors),
   );
   throw new Error("Invalid environment variables");
 }
@@ -25,7 +25,7 @@ if (_clientEnv.success === false) {
 /**
  * Validate that client-side environment variables are exposed to the client.
  */
-for (let key of Object.keys(_clientEnv.data)) {
+for (const key of Object.keys(_clientEnv.data)) {
   if (!key.startsWith("NEXT_PUBLIC_")) {
     console.warn("❌ Invalid public environment variable name:", key);
 

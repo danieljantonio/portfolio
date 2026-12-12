@@ -1,4 +1,4 @@
-@import './variables.scss';
+@use './variables' as *;
 
 @font-face {
 	font-family: 'Mononoki';
@@ -23,12 +23,12 @@ body {
 	background-color: $bg-primary;
 	font-size: $text-rg;
 	color: $text-primary;
-	@media (max-width: 600px) {
-		font-size: $text-sm;
-	}
 	overflow-x: hidden;
 	line-height: 2rem;
 	min-height: 100vh;
+	@media (max-width: 600px) {
+		font-size: $text-sm;
+	}
 }
 
 main {
