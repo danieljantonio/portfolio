@@ -1,4 +1,4 @@
-@import '../variables.scss';
+@use '../variables' as *;
 
 .about {
 	.image-container {
@@ -47,10 +47,10 @@
 @media (max-width: 890px) {
 	.row-experience {
 		flex-direction: column;
+		margin-bottom: 2rem;
 		.highlight {
 			font-size: $text-lg;
 		}
-		margin-bottom: 2rem;
 	}
 	.text-container {
 		padding: 0 1rem !important;

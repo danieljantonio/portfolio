@@ -1,4 +1,4 @@
-import { faGithubAlt, faInstagram, faLinkedin, faTwitter } from '@fortawesome/free-brands-svg-icons';
+import { faGithubAlt, faInstagram, faLinkedin } from '@fortawesome/free-brands-svg-icons';
 
 import Card from '../components/common/card.common';
 import Head from 'next/head';

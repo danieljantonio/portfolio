@@ -9,21 +9,21 @@ const Header: FC = () => {
 		<div className={s['nav-container']}>
 			<div className={s['gradient']}></div>
 			<nav className={s['nav']}>
-				<Link href='/'>
-					<a className={s['brand']}>Jedidiah.dev</a>
+				<Link href='/' className={s['brand']}>
+					Jedidiah.dev
 				</Link>
 				<div className={s['nav-items']}>
-					<Link href='/'>
-						<a className={pathname === '/' ? s['nav-active'] : ''}>Home</a>
+					<Link href='/' className={pathname === '/' ? s['nav-active'] : ''}>
+						Home
 					</Link>
-					<Link href='/about'>
-						<a className={pathname === '/about' ? s['nav-active'] : ''}>About</a>
+					<Link href='/about' className={pathname === '/about' ? s['nav-active'] : ''}>
+						About
 					</Link>
-					<Link href='/projects'>
-						<a className={pathname === '/projects' ? s['nav-active'] : ''}>Projects</a>
+					<Link href='/projects' className={pathname === '/projects' ? s['nav-active'] : ''}>
+						Projects
 					</Link>
-					<Link href='/contact'>
-						<a className={pathname === '/contact' ? s['nav-active'] : ''}>Contact</a>
+					<Link href='/contact' className={pathname === '/contact' ? s['nav-active'] : ''}>
+						Contact
 					</Link>
 				</div>
 			</nav>

@@ -1,4 +1,3 @@
-import { useRouter } from 'next/router';
 import { FC } from 'react';
 import s from '../../styles/components/card.module.scss';
 
