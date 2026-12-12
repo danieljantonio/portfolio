@@ -22,8 +22,7 @@ const About: NextPage = () => {
 					<a href='https://www.grab.com' target='_blank' rel='noreferrer' className='highlight'>
 						Grab
 					</a>{' '}
-					on GrabInsure, where I focus on{' '}
-					<span className='highlight'>AI &amp; agentic development</span>—building autonomous coding-agent loops, live-service verification guardrails, and AI-automated security/testing workflows while mentoring engineers through talks and hands-on workshops—alongside simplifying frontend and platform infrastructure, rolling out observability at scale, and shipping regional insurance products across Southeast Asia. Before Grab, I co-led a banking leads platform at Accenture in Kuala Lumpur, Malaysia and built eCommerce, CMS, and point-of-sale systems for clients across Indonesia and Malaysia.
+					on GrabInsure, where I focus on <span className='highlight'>AI &amp; agentic development</span>, platform infrastructure, observability, and security. I build autonomous coding-agent loops and live-service verification guardrails, mentor engineers through AI talks and workshops, and ship regional insurance products across Southeast Asia. Before Grab, I co-led a banking leads platform at Accenture in Kuala Lumpur, Malaysia and built eCommerce, CMS, and point-of-sale systems for clients across Indonesia and Malaysia.
 				</div>
 				<div className={s['paragraph']}>
 					Outside of work, I spend my time playing the drums, managing a 55-person church music team, enjoying a good cup of coffee, playing DotA 2, and occasionally joining charitable events. I love finding better systems to learn, mentor others, and keep growing.

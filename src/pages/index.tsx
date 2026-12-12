@@ -43,12 +43,12 @@ const Home: NextPage = () => {
 					colorCode='4'
 					title='Grab — GrabInsure'
 					stack='Agentic Engineering, TypeScript, React, Node.js, AWS, OpenTelemetry'
-					body='Leading cross-team agentic engineering workflows, platform infrastructure, observability, security hardening, and regional insurance product launches across Southeast Asia.'
+					body='Senior engineer on Grab’s regional insurance platform—leading AI & agentic workflows, platform infrastructure, observability, security, and product launches.'
 					highlights={[
-						'Built autonomous coding-agent loops (detect → fix → benchmark → auto-discard regressions → open MRs; 35+ MRs merged, suites up to 91% faster, ~75% lower runner-minutes) and live-service verification skills keeping high-volume agentic delivery at 0 production bugs.',
-						'Drove team-wide AI adoption through tech talks, hands-on workshops (model selection, guardrails, git worktrees), and mentoring engineers to automate daily workflows.',
-						'Automated large parts of a ~200-endpoint security audit & remediation with AI, alongside OpenTelemetry tracing (100% across 31 services), structured PII-safe logging, and Pyroscope profiling.',
-						'Migrated consumer and partner webviews to S3 + CloudFront (-67% frontend services, zero downtime), co-led platform consolidation with self-serve configuration UIs, and shipped guest checkout & regional launches across SG, ID, and TH.',
+						'Built autonomous coding-agent CI loops (tests up to 91% faster, ~75% lower runner-minutes) and live-service verification guardrails, shipping AI-accelerated work with 0 production bugs.',
+						'Drove team AI adoption through talks, hands-on workshops, and peer mentoring on practical agentic workflows.',
+						'Hardened ~200 public endpoints with AI-assisted audits and rolled out 100% OpenTelemetry tracing across 31 backend services.',
+						'Cut frontend services by 67% with a zero-downtime S3/CloudFront migration and shipped guest checkout & regional launches across SG, ID, and TH.',
 					]}
 				/>
 				<Card
