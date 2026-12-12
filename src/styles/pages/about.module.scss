@@ -26,6 +26,8 @@
 	.row-experience {
 		display: flex;
 		justify-content: space-between;
+		align-items: baseline;
+		margin-bottom: 0.75rem;
 		.highlight {
 			color: $text-light;
 		}
@@ -34,11 +36,12 @@
 			float: right;
 			text-align: left;
 			margin-left: 2rem;
+			white-space: nowrap;
 		}
 		.work-details {
 			min-width: 60%;
 			display: flex;
-			justify-content: end;
+			justify-content: flex-end;
 			padding-right: 1rem;
 		}
 	}

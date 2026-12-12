@@ -11,29 +11,27 @@ const About: NextPage = () => {
 			<div className={s['text-container']}>
 				<div className={s['header']}>Who am I?</div>
 				<div className={s['paragraph']}>
-					My name is Daniel Jedidiah Antonio, a remote full stack developer based in Indonesia. I graduated with a BSc (hons) in Computer Science and Masters of Business Administration, the later while working in{' '}
-					<a href='https://pixlr.com' className='highlight'>
+					My name is Daniel Jedidiah Antonio, a senior full-stack software engineer based in Jakarta, Indonesia. I graduated with a BSc (Hons) in Computer Science and a Master of Business Administration, completing the latter while working at{' '}
+					<a href='https://pixlr.com' target='_blank' rel='noreferrer' className='highlight'>
 						Pixlr.com
 					</a>{' '}
-					and freelancing for the first half.
+					and consulting on freelance projects.
 				</div>
 				<div className={s['paragraph']}>
-					I am currently working as a freelance remote developer for a plethora of clients, creating eCommerce platforms, dashboards, CMS, CRMs, mobile, and SaaS applications. These applications are built using React, React Native,
-					Typescript, MongoDB, Stripe, and various other technologies.
+					I currently work at{' '}
+					<a href='https://www.grab.com' target='_blank' rel='noreferrer' className='highlight'>
+						Grab
+					</a>{' '}
+					on GrabInsure, where I focus on simplifying frontend and platform infrastructure, rolling out observability and security hardening at scale, building practical AI-assisted engineering and verification workflows, and shipping regional insurance products across Southeast Asia. Before Grab, I co-led a banking leads platform at Accenture in Kuala Lumpur, Malaysia and built eCommerce, CMS, and point-of-sale systems for clients across Indonesia and Malaysia.
 				</div>
 				<div className={s['paragraph']}>
-					Outside of work, I spend my time playing the drums, enjoying a nice cup of coffee, playing DotA 2, and occassionally joining charitable events near me. I enjoy learning various ways to develop myself further and have been studying
-					and trading stocks recently.
+					Outside of work, I spend my time playing the drums, managing a 55-person church music team, enjoying a good cup of coffee, playing DotA 2, and occasionally joining charitable events. I love finding better systems to learn, mentor others, and keep growing.
 				</div>
 				<div className={s['paragraph']}>
 					If you&apos;d like to know more about me and my activities, feel free to follow me on{' '}
 					<a className='highlight' href='https://instagram.com/jedidiahaaaaa' target='_blank' rel='noreferrer'>
 						Instagram
-					</a>{' '}
-					{/* and{' '}
-					<a className='highlight' href='https://twitter.com/danieljdanielj' target='_blank' rel='noreferrer'>
-						Twitter
-					</a> */}
+					</a>
 					.
 				</div>
 			</div>
@@ -42,10 +40,24 @@ const About: NextPage = () => {
 				<div className={s['text-container']}>
 					<div className={s['header']}>Work Experience</div>
 					<div className={s['row-experience']}>
+						<div className={s['highlight']}>Grab (GrabInsure)</div>
+						<div className={s['work-details']}>
+							<div className={s['work-role']}>Senior Software Engineer</div>
+							<div className={s['work-date']}>2025 - Present</div>
+						</div>
+					</div>
+					<div className={s['row-experience']}>
+						<div className={s['highlight']}>Accenture</div>
+						<div className={s['work-details']}>
+							<div className={s['work-role']}>Senior Full-Stack Developer (Contract)</div>
+							<div className={s['work-date']}>2024 - 2025</div>
+						</div>
+					</div>
+					<div className={s['row-experience']}>
 						<div className={s['highlight']}>Freelance</div>
 						<div className={s['work-details']}>
-							<div className={s['work-role']}>Full Stack | Mobile Developer</div>
-							<div className={s['work-date']}>2019 - Present</div>
+							<div className={s['work-role']}>Tech Consultant &amp; Full-Stack Developer</div>
+							<div className={s['work-date']}>2020 - Present</div>
 						</div>
 					</div>
 					<div className={s['row-experience']}>

@@ -31,8 +31,8 @@ const Contact: NextPage = () => {
 					<input type='email' id='email' onChange={(e) => setForm({ ...form, email: e.target.value })} placeholder='johndoe@gmail.com' />
 				</div>
 				<div className={s['input-container']}>
-					<label htmlFor='name'>Inquiry: </label>
-					<textarea id='email' rows={5} onChange={(e) => setForm({ ...form, inquiry: e.target.value })} placeholder="I'd like to create a web app." />
+					<label htmlFor='inquiry'>Inquiry: </label>
+					<textarea id='inquiry' rows={5} onChange={(e) => setForm({ ...form, inquiry: e.target.value })} placeholder="I'd like to create a web app." />
 				</div>
 				<button type='submit' form='contact-form'>
 					Email
