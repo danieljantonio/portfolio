@@ -24,6 +24,7 @@
 		font-weight: normal;
 	}
 	.card-content {
+		flex: 1;
 		margin: 0 1rem;
 	}
 	.card-header {
@@ -32,6 +33,7 @@
 		font-weight: bolder;
 		display: flex;
 		justify-content: space-between;
+		gap: 1rem;
 		.card-title {
 			color: $text-light;
 		}
@@ -40,11 +42,27 @@
 		font-weight: normal;
 		text-align: justify;
 	}
+	.card-list {
+		margin: 0.75rem 0 0;
+		padding-left: 1.25rem;
+		font-weight: normal;
+		li {
+			margin-bottom: 0.4rem;
+		}
+		li:last-child {
+			margin-bottom: 0;
+		}
+	}
 
 	&:hover {
 		cursor: pointer;
 		background-color: $bg-tertiary;
 		transition: 250ms ease;
+	}
+
+	&.card-static:hover {
+		cursor: default;
+		background-color: $bg-secondary;
 	}
 }
 
@@ -79,4 +97,8 @@
 .cb-3 {
 	border: 1px solid white;
 	background: linear-gradient(45deg, #ffa69e, #861657);
+}
+.cb-4 {
+	border: 1px solid white;
+	background: linear-gradient(45deg, #00b14f, #23d5ab);
 }
