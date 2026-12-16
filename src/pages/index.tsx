@@ -23,7 +23,7 @@ const Home: NextPage = () => {
 						Grab
 					</a>
 					&apos;s insurance platform (GrabInsure), specializing in{' '}
-					<span className='highlight'>AI &amp; agentic development</span>, frontend &amp; platform infrastructure, observability, and security hardening—building autonomous coding-agent loops, live-service verification guardrails, and mentoring teams on practical, cost-effective AI workflows. Previously, I built enterprise banking systems at Accenture in Kuala Lumpur, worked at{' '}
+					<span className='highlight'>L4–L5 AI &amp; agentic engineering</span>, frontend &amp; platform infrastructure, observability, and security hardening—building multi-repo full-stack (FE/BE) agent orchestrations, self-improving CI/CD, proof-driven verification guardrails, and autonomous MR/PR babysitters while mentoring teams on practical, cost-effective AI workflows. Previously, I built enterprise banking systems at Accenture in Kuala Lumpur, worked at{' '}
 					<a href='https://pixlr.com' target='_blank' className='highlight' rel='noreferrer'>
 						Pixlr
 					</a>
@@ -45,7 +45,7 @@ const Home: NextPage = () => {
 					stack='Agentic Engineering, TypeScript, React, Node.js, AWS, OpenTelemetry'
 					body='Senior engineer on Grab’s regional insurance platform—leading AI & agentic workflows, platform infrastructure, observability, security, and product launches.'
 					highlights={[
-						'Built autonomous coding-agent CI loops (tests up to 91% faster, ~75% lower runner-minutes) and live-service verification guardrails, shipping AI-accelerated work with 0 production bugs.',
+						'Built L4–L5 agentic workflows: multi-repo full-stack (FE/BE) orchestrations, self-improving CI/CD loops (tests up to 91% faster, ~75% lower runner-minutes), proof-backed live-service verification, and autonomous MR/PR babysitters—shipping at high volume with 0 production bugs.',
 						'Drove team AI adoption through talks, hands-on workshops, and peer mentoring on practical agentic workflows.',
 						'Hardened ~200 public endpoints with AI-assisted audits and rolled out 100% OpenTelemetry tracing across 31 backend services.',
 						'Cut frontend services by 67% with a zero-downtime S3/CloudFront migration and shipped guest checkout & regional launches across SG, ID, and TH.',
@@ -64,7 +64,7 @@ const Home: NextPage = () => {
 					body='Designed and built a specialized point-of-sale and automated reporting system for one of Indonesia’s largest martabak chains, enabling managers to oversee 4x more stores.'
 				/>
 				<div className='paragraph'>
-					See more work and freelance projects on the{' '}
+					See more agentic builds, work, and freelance projects on the{' '}
 					<Link href='/projects' className='highlight'>
 						Projects
 					</Link>{' '}
