@@ -22,7 +22,7 @@ const About: NextPage = () => {
 					<a href='https://www.grab.com' target='_blank' rel='noreferrer' className='highlight'>
 						Grab
 					</a>{' '}
-					on GrabInsure, where I focus on <span className='highlight'>AI &amp; agentic development</span>, platform infrastructure, observability, and security. I build autonomous coding-agent loops and live-service verification guardrails, mentor engineers through AI talks and workshops, and ship regional insurance products across Southeast Asia. Before Grab, I co-led a banking leads platform at Accenture in Kuala Lumpur, Malaysia and built eCommerce, CMS, and point-of-sale systems for clients across Indonesia and Malaysia.
+					on GrabInsure, where I focus on <span className='highlight'>L4–L5 AI &amp; agentic engineering</span>, platform infrastructure, observability, and security. I design multi-repo and full-stack (frontend + backend) agent orchestrations, self-improving CI/CD pipelines, proof-driven verification guardrails, and autonomous MR/PR babysitters—while mentoring engineers through AI talks and workshops and shipping regional insurance products across Southeast Asia. Before Grab, I co-led a banking leads platform at Accenture in Kuala Lumpur, Malaysia and built eCommerce, CMS, and point-of-sale systems for clients across Indonesia and Malaysia.
 				</div>
 				<div className={s['paragraph']}>
 					Outside of work, I spend my time playing the drums, managing a 55-person church music team, enjoying a good cup of coffee, playing DotA 2, and occasionally joining charitable events. I love finding better systems to learn, mentor others, and keep growing.
@@ -74,9 +74,9 @@ const About: NextPage = () => {
 				<div className={s['text-container']}>
 					<div className={s['header']}>Skills &amp; Capabilities</div>
 					<div className={s['skill-group']}>
-						<div className={s['skill-title']}>AI &amp; Agentic Development</div>
+						<div className={s['skill-title']}>AI &amp; Agentic Engineering (L4–L5)</div>
 						<div className={s['skill-items']}>
-							Autonomous coding-agent loops, verification-first guardrails, live-service verification skills, AI-assisted security auditing &amp; testing, model selection &amp; cost optimization, git worktrees, team enablement &amp; workshops
+							Multi-repo &amp; full-stack (FE/BE) orchestrations, autonomous MR/PR babysitters, self-improving CI/CD loops, proof-driven &amp; live-service verification guardrails, multi-model orchestration &amp; parallel subagent swarms, context engineering (AGENTS.md, domain glossaries, ADRs), code-first automation (Python/CLI over heavy MCPs), AI-assisted security auditing, parallel git worktrees, team enablement &amp; workshops
 						</div>
 					</div>
 					<div className={s['skill-group']}>
@@ -88,7 +88,7 @@ const About: NextPage = () => {
 					<div className={s['skill-group']}>
 						<div className={s['skill-title']}>Backend, Cloud &amp; Observability</div>
 						<div className={s['skill-items']}>
-							Node.js, Express, REST APIs, MongoDB, Prisma, AWS (S3, CloudFront), OpenTelemetry, Pyroscope, CI/CD optimization &amp; sharding
+							Node.js, Express, REST APIs, PostgreSQL (Neon, PGlite), Drizzle ORM, MongoDB, Prisma, AWS (S3, CloudFront), Cloudflare R2, OpenTelemetry, Pyroscope, Playwright E2E, CI/CD optimization &amp; sharding
 						</div>
 					</div>
 					<div className={s['skill-group']}>
